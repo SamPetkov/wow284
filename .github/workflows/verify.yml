@@ -58,6 +58,11 @@ jobs:
           cmp tmp/export/edges.csv results/edges.csv
           cmp tmp/export/adjacency_matrix.csv results/adjacency_matrix.csv
           cmp tmp/export/distance_matrix.csv results/distance_matrix.csv
+      - name: Install pdfinfo for release validation
+        if: github.ref == 'refs/heads/main'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends poppler-utils
       - name: Check release files on the release branch
         if: github.ref == 'refs/heads/main'
         run: python scripts/validate_repository.py
