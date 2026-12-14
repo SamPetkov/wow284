@@ -1,6 +1,9 @@
 MANIFEST.txt
 README.md
 SHA256SUMS
+anc/lean/FourSteps.lean
+anc/lean/NeighborhoodTests.lean
+anc/lean/OrderElimination.lean
 anc/scripts/WOW_JOINT_PILOT.json
 anc/scripts/verify_round3_high_edge_filter.py
 anc/scripts/verify_round5_joint_pairs.py

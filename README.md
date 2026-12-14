@@ -3,7 +3,7 @@
 **Author:** Samuil Petkov<br>
 **Affiliation:** Department of Physics, École normale supérieure, Université PSL, Paris, France<br>
 **Email:** <samuil.petkov@phys.ens.psl.eu><br>
-**Revised manuscript:** prepared 14 November 2026<br>
+**Revised manuscript:** prepared 14 December 2026<br>
 **Certificate baseline:** historical release `v2.2.8` (29 July 2026)
 
 The current manuscript, PDF, bibliography and submission metadata are in
@@ -22,7 +22,7 @@ $$
 Consequently WOW-284 holds for `k = 2`, is an equality for `k = 3`, and
 fails for every realizable degree `k > 3`.
 
-The expanded manuscript goes beyond the explicit counterexamples. It
+The minimum order of a strict counterexample is between 24 and 38. Theorem 9.5 gives the lower bound by a written argument. The paper also
 proves the regular diameter-three score identity, degree and diameter
 obstructions, the exact optimum and rigidity of the all-degree one-variable
 nonbacktracking LP bound, the integral optimal-slack excess theorem, sharper
@@ -181,7 +181,7 @@ Primary links:
 - `results/verification_40.json` - machine-readable exact verification record for the 40-vertex graph.
 - `results/edges.csv`, `results/adjacency_matrix.csv`, `results/distance_matrix.csv` - complete graph data.
 - `data/graphs/` - machine-readable representations of the 38-, 39-, 40-, 42-, and 50-vertex graphs.
-- `arxiv/wow284_arxiv_source.zip` - arXiv source archive containing `main.tex`, `references.bib`, `main.bbl`, `petkov-preprint.sty`, and the ancillary files under `anc/scripts/` (mirrored in `arxiv/anc/scripts/`).
+- `arxiv/wow284_arxiv_source.zip` - arXiv source archive containing `main.tex`, `references.bib`, `main.bbl`, `petkov-preprint.sty`, and the [ancillary files](arxiv/anc/).
 - `CITATION.cff`, `LICENSE`, `LICENSE_SCOPE.md` - citation and CC BY 4.0 metadata.
 - `arxiv/MANIFEST.txt`, `arxiv/SHA256SUMS` - integrity records for the current manuscript directory.
 - `BUILD_VERIFICATION.txt`, root `SHA256SUMS` - historical release records, published by the project website.
@@ -302,9 +302,8 @@ The upload archive is [`arxiv/wow284_arxiv_source.zip`](arxiv/wow284_arxiv_sourc
 It excludes PDFs, logs, caches, repository administration and proof audits
 because arXiv asks authors not to include files that are unnecessary for TeX
 processing. The archive includes the matching `.bbl`, `.bib` and stylesheet,
-and three verification scripts with their data file as arXiv ancillary files
-under `anc/scripts/`. The main file has the fixed date 29 July 2026, the date
-of the first arXiv posting, rather than a dynamic `\today`.
+three verification scripts with their data file in `anc/scripts/`, and three
+supporting Lean files in `anc/lean/`.
 
 Release [`v2.2.8`](https://github.com/SamPetkov/wow284/releases/tag/v2.2.8)
 remains the historical certificate baseline. The current replacement source

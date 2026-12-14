@@ -1,4 +1,4 @@
-\begin{thebibliography}{29}
+\begin{thebibliography}{28}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -17,13 +17,6 @@ Siemion Fajtlowicz.
 \newblock Written on the wall: Conjectures derived on the basis of the program
   {Galatea Gabriella Graffiti}.
 \newblock Technical report, University of Houston, 1998.
-
-\bibitem[Hoffman and Singleton(1960)]{HoffmanSingleton1960}
-Alan~J. Hoffman and Robert~R. Singleton.
-\newblock On {Moore} graphs with diameters 2 and 3.
-\newblock \emph{IBM Journal of Research and Development}, 4\penalty0
-  (5):\penalty0 497--504, 1960.
-\newblock \doi{10.1147/rd.45.0497}.
 
 \bibitem[{Capy Build}(2026)]{CapyBuild2026}
 {Capy Build}.
@@ -47,13 +40,6 @@ Aditi Howlader and Pratima Panigrahi.
 \newblock \emph{Linear Algebra and its Applications}, 636:\penalty0 115--133,
   2022.
 \newblock \doi{10.1016/j.laa.2021.11.014}.
-
-\bibitem[Fiol(2016)]{Fiol2016}
-Miquel~{\`A}ngel Fiol.
-\newblock Quotient-polynomial graphs.
-\newblock \emph{Linear Algebra and its Applications}, 488:\penalty0 363--376,
-  2016.
-\newblock \doi{10.1016/j.laa.2015.09.053}.
 
 \bibitem[Nozaki(2015)]{Nozaki2015}
 Hiroshi Nozaki.
@@ -119,6 +105,13 @@ Edwin~R. van Dam and Willem~H. Haemers.
   2003.
 \newblock \doi{10.1016/S0024-3795(03)00483-X}.
 
+\bibitem[Fiol(2016)]{Fiol2016}
+Miquel~{\`A}ngel Fiol.
+\newblock Quotient-polynomial graphs.
+\newblock \emph{Linear Algebra and its Applications}, 488:\penalty0 363--376,
+  2016.
+\newblock \doi{10.1016/j.laa.2015.09.053}.
+
 \bibitem[Cameron et~al.(1976)Cameron, Goethals, Seidel, and
   Shult]{CameronEtAl1976}
 Peter~J. Cameron, Jean-Marie Goethals, Johan~J. Seidel, and Ernest~E. Shult.
@@ -148,11 +141,12 @@ Derek~H. Smith and Roberto Montemanni.
 \newblock \emph{Axioms}, 15\penalty0 (5):\penalty0 332, 2026.
 \newblock \doi{10.3390/axioms15050332}.
 
-\bibitem[McKay and Piperno(2014)]{McKayPiperno2014}
-Brendan~D. McKay and Adolfo Piperno.
-\newblock Practical graph isomorphism, {II}.
-\newblock \emph{Journal of Symbolic Computation}, 60:\penalty0 94--112, 2014.
-\newblock arXiv:1301.1493.
+\bibitem[Hoffman and Singleton(1960)]{HoffmanSingleton1960}
+Alan~J. Hoffman and Robert~R. Singleton.
+\newblock On {Moore} graphs with diameters 2 and 3.
+\newblock \emph{IBM Journal of Research and Development}, 4\penalty0
+  (5):\penalty0 497--504, 1960.
+\newblock \doi{10.1147/rd.45.0497}.
 
 \bibitem[Cvetkovi{\'c} et~al.(2004)Cvetkovi{\'c}, Rowlinson, and
   Simi{\'c}]{CvetkovicEtAl2004}
