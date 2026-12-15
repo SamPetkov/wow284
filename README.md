@@ -62,6 +62,18 @@ $$
 
 and the conjectured inequality fails by the strict gap $3$.
 
+<!-- mathematical-illustration -->
+## Can removing six vertices rescue a failed inequality?
+
+Pick a vertex and count how many neighbors each of its neighbors has. The average is its *dual degree*. WOW-284 proposed that in any connected graph with at least three vertices and no triangles or four-cycles, the smallest such average is at most $-\lambda_{\min}(D)$, where $D$ lists the shortest distances between all pairs of vertices.
+
+In the 50-vertex Hoffman–Singleton graph every vertex has seven neighbors, yet the proposed ceiling is just four. Delete a vertex and some two-step routes become three-step detours, changing the ceiling itself. The paper proves that **every** deletion of up to five vertices preserves the counterexample and exhibits a set of six that restores the inequality.
+
+![Rows and columns disappear from a distance matrix while the minimum dual degree falls and the spectral ceiling rises past it on the sixth deletion.](docs/intuition/motion.gif)
+
+The animation recomputes distances for one deletion sequence from the paper and plots rounded numerical values, with yellow cells marking three-step routes. [Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## A 40-vertex induced counterexample
 
 Deleting the induced Petersen graph
